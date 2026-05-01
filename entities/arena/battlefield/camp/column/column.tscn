@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bdoqbh3iq6kl7"]
+
+[ext_resource type="Script" uid="uid://dqcwgupr12bjg" path="res://entities/arena/battlefield/camp/column/column.gd" id="1_5ovra"]
+
+[node name="Column" type="Node2D" unique_id=1292713494]
+script = ExtResource("1_5ovra")

@@ -1,0 +1,4 @@
+res://entities/arena/battlefield/battlefield.tscn
+res://entities/arena/battlefield/battlefield.gd
+res://global/Crane.gd
+res://entities/arena/battlefield/camp/spot/spot.gd
